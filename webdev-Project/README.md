@@ -4,8 +4,8 @@
 
 ## Live Demo
 
-- **Netlify:** [Paste your Timer Suite Netlify URL]
-- **Vercel:** [Paste your Timer Suite Vercel URL]
+- **Netlify:** [https://stopwatch-and-countdown-suite-webproject-i23c-pi6d490xw.vercel.app]
+- **Vercel:** [https://stopwatch-and-countdown-suite.netlify.app/]
 
 ## Problem Statement
 
